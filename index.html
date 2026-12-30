@@ -12,6 +12,39 @@
        bottom: 32px;
        left: 32px;
       }
+     #cookie-btn {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%; /* 綺麗な丸にする */
+      border: 4px solid #b5763a; /* 焼き目のフチ */
+      cursor: pointer; /* マウスを乗せたときに指マークにする */
+
+       /* チョコチップ（複数の黒い丸）と生地のグラデーションを重ねる */
+      background:
+        radial-gradient(circle at 30% 30%, #3d2212 12px, transparent 13px),
+        radial-gradient(circle at 65% 25%, #3d2212 10px, transparent 11px),
+        radial-gradient(circle at 75% 60%, #3d2212 14px, transparent 15px),
+        radial-gradient(circle at 40% 75%, #3d2212 11px, transparent 12px),
+        radial-gradient(circle at 20% 60%, #3d2212 9px, transparent 10px),
+        radial-gradient(circle at 52% 48%, #3d2212 13px, transparent 14px),
+        radial-gradient(circle at 35% 35%, #e6a863, #c47d3b 70%, #9c5b21 100%);
+
+      /* 立体感と内側の焼き色の影 */
+      box-shadow:
+        inset 0 0 20px rgba(84, 42, 10, 0.7),
+        0 10px 20px rgba(0, 0, 0, 0.3);
+
+      transition: transform 0.08s; /* 押したときの動きをなめらかにする */
+     }
+
+    /* クリック（タップ）した瞬間に少しへこむ動き */
+    #cookie-btn:active {
+      transform: scale(0.93);
+      box-shadow:
+        inset 0 0 25px rgba(84, 42, 10, 0.8),
+        0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
     </style>
   </head>
 
@@ -24,6 +57,7 @@
     <div id="game">
       <p>今のスコア</p>
       <p id="score-display">0</p>
+      <button id="cookie-btn"></button>
       <button id="Reset">リセット</button>
     </div>
   
