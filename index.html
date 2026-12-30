@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <head>
-  <>
+  <meta charset="UTF-8">
   <title>2048(コード手打ち版)</title>
   <style>
     body{text-align: center;}
@@ -42,6 +42,9 @@
     <div class="cell"></div>
   </div>
   <script>
+    //ページの中からcellを探してcellsという棚に入れる
+    let cells = document.querySelectAll(".cell");
+    for (let i = 0; i<16; i++){cells[i].textContent = i;}
     
   </script>
 </body>
