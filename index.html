@@ -51,7 +51,7 @@
   <script>
     //ページの中からcellを探してcellsという棚に入れる↓
           let cells = document.querySelectorAll(".cell");
-      let board =;
+      let board = new Array(16).fill(0);
 
       function draw() {
         for (let i = 0; i < 16; i++) {
