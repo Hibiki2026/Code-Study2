@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <title> クッキークリッカー</title>
     <style>
-      h1, h6 {
+      h1, h4 {
         text-align: center;
       }
     </style>
@@ -13,17 +13,27 @@
   <body>
    <!-- タイトル -->
     <h1>クッキークリッカー</h1>
-    <h6>Cookie Clicker</h6>
+    <h4>Cookie Clicker</h4>
    
     <!-- ゲーム時画面 -->
     <div id="game">
+      <p>今のスコア</p>
+      <p id="score-display">0</p>
       <p><button id="Reset">リセット</button></p>
     </div>
-   
-   
+  
+    <script>
+     let score = 0;
+     //リセットボタンの動き
+      document.getElementById("Reset").onclick = function() {
+       if (confirm("本当にリセットしますか？")){
+        score = 0;
+        document.getElementById("score-display").textContent = score;
+        alert("リセットしました")
+       }else{
+        alert("ゲームに戻ります")
+       };
+      
+    </script>
   </body>
-
-  <script>
-   
-  </script>
 </html>
