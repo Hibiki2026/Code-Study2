@@ -44,8 +44,17 @@
   <script>
     //ページの中からcellを探してcellsという棚に入れる↓
     let cells = document.querySelectorAll(".cell");
-    let board =[2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,];
-    for (let i = 0; i<16; i++){if (board[i]=== 0){cells[i].textContent = "";}else{cells[i].textContent = board[i];}}
-    
+    let board =[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,];
+    function draw(){
+    for (let i = 0; i<16; i++){if (board[i]=== 0){cells[i].textContent = "";}else{cells[i].textContent = board[i];}}}
+    draw();
+    functionaddtile(){let r = Math.floor(Math.random()*16);
+                      if (board[r] === 0){board[r] = 2;
+                                          draw();
+                                         }else{addTile();
+                                             }
+                     }
+    addTile();
+    addTile();
   </script>
 </body>
