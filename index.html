@@ -50,38 +50,58 @@
   </div>
   <script>
     //ページの中からcellを探してcellsという棚に入れる↓
-    let cells = document.querySelectorAll(".cell");
-    let board =[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, ま0, 0];
-    function draw(){
-    for (let i = 0; i<16; i++){if (board[i]=== 0){cells[i].textContent = "";}else{cells[i].textContent = board[i];}}}
-    draw();
-    function addTile(){let r = Math.floor(Math.random()*16);
-                      if (board[r] === 0){board[r] = 2;
-                                          draw();
-                                         }else{addTile();
-                                             }
-                     }
-    addTile();
-    addTile();
-    function slide(row){row = row.filter(num =>num !== 0);
-    for (let i =0; i < row.length - 1; i++){if (row[i] === row[i + 1]){row[i] = row[i] * 2;
-                                                                       row[i + 1] = 0;
-                                                                      }
-                                           }
-    row = row.filter(num => num!== 0);
-    while (row.length < 4){row.push(0)
-                          }return row;
-                       }
-    document.getElementById("leftBtn").addEventListener("click",function(){
-      for (let i = 0; i < 16; i = i + 4){
-        let newRow = slide([board[i],board[i + 1],board[i + 2],board[i + 3]]);
-        board[i] = newRow[0];
-        board[i + 1] = newRow[1];
-        board[i + 2] = newRow[2];
-        board[i + 3] = newRow[3];
+          let cells = document.querySelectorAll(".cell");
+      let board =;
+
+      function draw() {
+        for (let i = 0; i < 16; i++) {
+          if (board[i] === 0) {
+            cells[i].textContent = "";
+          } else {
+            cells[i].textContent = board[i];
+          }
+        }
       }
-      addTitle();
-    });
+
+      function addTile() {
+        let r = Math.floor(Math.random() * 16);
+        if (board[r] === 0) {
+          board[r] = 2;
+          draw();
+        } else {
+          addTile();
+        }
+      }
+
+      addTile();
+      addTile();
+
+      function slide(row) {
+        row = row.filter(num => num !== 0);
+        for (let i = 0; i < row.length - 1; i++) {
+          if (row[i] === row[i + 1]) {
+            row[i] = row[i] * 2;
+            row[i + 1] = 0;
+          }
+        }
+        row = row.filter(num => num !== 0);
+        while (row.length < 4) {
+          row.push(0);
+        }
+        return row;
+      }
+
+      document.getElementById("leftBtn").addEventListener("click", function() {
+        for (let i = 0; i < 16; i = i + 4) {
+          let newRow = slide([board[i], board[i + 1], board[i + 2], board[i + 3]]);
+          board[i] = newRow[0];
+          board[i + 1] = newRow[1];
+          board[i + 2] = newRow[2];
+          board[i + 3] = newRow[3];
+        }
+        addTile();
+      });
+
   </script>
 </body>
 </html>
