@@ -1,107 +1,26 @@
 <!DOCTYPE html>
-<head>
-  <meta charset="UTF-8">
-  <title>2048(コード手打ち版)</title>
-  <style>
-    body{text-align: center;}
-    #board{display: grid;
-           grid-template-columns: repeat(4, 70px);
-           gap: 10px;
-           justify-content: center;
-          }
-    .cell{width: 70px;
-          height: 70px;
-          background-color: #cdc1b4;
-          border-radius: 5px;
-          font-size: 28px;
-          font-weight: bold;
-          line-height: 70px;
-         }
-    button{font-size: 32px;
-           padding: 16px 16px;
-           margin-top: 20px}
-  </style>  
-</head>
+ 
+  <head>
+    <meta charset="UTF-8">
+    <title> クッキークリッカー</title>
+    <style>
+      h1, h6 {
+        text-align: center;
+      }
+    </style>
+  </head>
 
-<body>
-  <h1>2048(コード手打ち版)</h1>
-  
-  <div id="board">
-    <div class="cell"></div>
-    <div class="cell"></div>
-    <div class="cell"></div>
-    <div class="cell"></div>
-    <div class="cell"></div>
-    <div class="cell"></div>
-    <div class="cell"></div>
-    <div class="cell"></div>
-    <div class="cell"></div>
-    <div class="cell"></div>
-    <div class="cell"></div>
-    <div class="cell"></div>
-    <div class="cell"></div>
-    <div class="cell"></div>
-    <div class="cell"></div>
-    <div class="cell"></div>
-  </div>
-  <div>
-    <p><button id="upBtn">↑</button></p>
-    <p><button id="leftBtn">←</button><button id="downBtn">↓</button><button id="rightBtn">→</button></p>
-  </div>
+  <body>
+    <h1>クッキークリッカー</h1>
+    <h6>Cookie Clicker</h6>
+    <div id=game>
+    <p><button id=Reset>リセット</button></p>
+    </div>
+    <div id=reset><style.display= none>
+    </div>
+  </body>
+
   <script>
-    //ページの中からcellを探してcellsという棚に入れる↓
-          let cells = document.querySelectorAll(".cell");
-      let board = new Array(16).fill(0);
-
-      function draw() {
-        for (let i = 0; i < 16; i++) {
-          if (board[i] === 0) {
-            cells[i].textContent = "";
-          } else {
-            cells[i].textContent = board[i];
-          }
-        }
-      }
-
-      function addTile() {
-        let r = Math.floor(Math.random() * 16);
-        if (board[r] === 0) {
-          board[r] = 2;
-          draw();
-        } else {
-          addTile();
-        }
-      }
-
-      addTile();
-      addTile();
-
-      function slide(row) {
-        row = row.filter(num => num !== 0);
-        for (let i = 0; i < row.length - 1; i++) {
-          if (row[i] === row[i + 1]) {
-            row[i] = row[i] * 2;
-            row[i + 1] = 0;
-          }
-        }
-        row = row.filter(num => num !== 0);
-        while (row.length < 4) {
-          row.push(0);
-        }
-        return row;
-      }
-
-      document.getElementById("leftBtn").addEventListener("click", function() {
-        for (let i = 0; i < 16; i = i + 4) {
-          let newRow = slide([board[i], board[i + 1], board[i + 2], board[i + 3]]);
-          board[i] = newRow[0];
-          board[i + 1] = newRow[1];
-          board[i + 2] = newRow[2];
-          board[i + 3] = newRow[3];
-        }
-        addTile();
-      });
-
+   
   </script>
-</body>
 </html>
