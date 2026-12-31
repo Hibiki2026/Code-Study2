@@ -34,7 +34,15 @@ body{
        right: 164px;
        height: 22.5px;
        font-size: 12px;
-}
+      }
+
+#inport {
+       position: fixed;
+       right: 364px;
+       bottom: 11.25px;
+       height: 22.5px;
+       font-size: 12px;
+      }
 
 #cookie-btn {
       width: 220px;
