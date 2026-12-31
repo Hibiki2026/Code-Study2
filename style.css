@@ -1,1 +1,127 @@
+body{
+       margin: 0;
+       color: white;
+      }
+      #ground2{
+       text-align: center;
+       background: repeating-linear-gradient(
+        90deg,
+        #1b2e4b,
+        #1b2e4b 40px,
+        #2b4a78 40px,
+        #2b4a78 80px
+       );
+       color: white;
+       position: fixed;
+       bottom: 45px;
+       width: 100%;
+       height: calc(100% - 45px);
+       left: 0px;
+       }
+     
+      #Reset {
+       position: fixed;
+       bottom: 32px;
+       left: 32px;
+       width: 100px;
+       height: 36px;
+       font-size: 12px;
+      }
+     #cookie-btn {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%; /* 綺麗な丸にする */
+      border: 4px solid #b5763a; /* 焼き目のフチ */
+      cursor: pointer; /* マウスを乗せたときに指マークにする */
 
+       /* チョコチップ（複数の黒い丸）と生地のグラデーションを重ねる */
+      background:
+        radial-gradient(circle at 30% 30%, #3d2212 12px, transparent 13px),
+        radial-gradient(circle at 65% 25%, #3d2212 10px, transparent 11px),
+        radial-gradient(circle at 75% 60%, #3d2212 14px, transparent 15px),
+        radial-gradient(circle at 40% 75%, #3d2212 11px, transparent 12px),
+        radial-gradient(circle at 20% 60%, #3d2212 9px, transparent 10px),
+        radial-gradient(circle at 52% 48%, #3d2212 13px, transparent 14px),
+        radial-gradient(circle at 35% 35%, #e6a863, #c47d3b 70%, #9c5b21 100%);
+
+      /* 立体感と内側の焼き色の影 */
+      box-shadow:
+        inset 0 0 20px rgba(84, 42, 10, 0.7),
+        0 10px 20px rgba(0, 0, 0, 0.3);
+
+      transition: transform 0.08s; /* 押したときの動きをなめらかにする */
+     }
+
+    /* クリック（タップ）した瞬間に少しへこむ動き */
+    #cookie-btn:active {
+      transform: scale(0.93);
+      box-shadow:
+        inset 0 0 25px rgba(84, 42, 10, 0.8),
+        0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+     #cookie-btn {
+      position: fixed;
+      left: 150px;
+      top: 150px
+     }
+     #score-display {
+      position: fixed;
+      top: 80px;
+      left: 250px;
+      font-size: 24px;
+     }
+
+     #nowscore {
+      position: fixed;
+      top: 50px;
+      left: 205px;
+      font-size: 24px;
+     }
+
+     #ground {
+       position: fixed;
+       left: 0px;
+       bottom: 0px;
+       width: 100%;
+       height: 45px;
+
+       /* 1. 上のフチに緑の芝生ラインをつける */
+       border-top: 8px solid #3e8e41;
+ 
+       /* 2. 土のグラデーション ＋ 小石のツブツブ模様を重ねる */
+       background:
+         radial-gradient(circle at 20% 40%, #3d2511 3px, transparent 4px),
+         radial-gradient(circle at 55% 70%, #8c5a32 4px, transparent 5px),
+         radial-gradient(circle at 80% 35%, #3d2511 3px, transparent 4px),
+         linear-gradient(to bottom, #7a4e28, #4d2f16);
+       background-size: 120px 45px; /* 120px幅ごとに小石の模様を繰り返す */
+
+       /* 3. 芝生のすぐ下に影を落として立体感を出す */
+       box-shadow: inset 0 6px 8px rgba(0, 0, 0, 0.45);
+     }
+
+    /*
+【CSS メモ：場所指定 ＆ 大きさ指定 一覧】
+※ /*
+■ 1. 大きさ指定
+  width: 200px;       (横幅)
+  height: 100px;      (高さ)
+  font-size: 20px;    (文字の大きさ / 初期値は16px)
+  border-radius: 50%; (角丸 / 50%で正円)
+
+■ 2. 場所指定①：画面の好きな角に固定
+  position: fixed;    (固定する合図・必須)
+  top: 20px;          (上からの距離)
+  bottom: 20px;       (下からの距離)
+  left: 20px;         (左からの距離)
+  right: 20px;        (右からの距離)
+
+■ 3. 場所指定②：真ん中に揃える
+  text-align: center; (中の文字やボタンを横中央へ)
+
+■ 4. 場所指定③：今の位置からズラす（余白）
+  margin-top: 30px;    (上にスキマ＝下にズラす)
+  margin-bottom: 30px; (下にスキマ)
+  margin-left: 30px;   (左にスキマ＝右にズラす)
+  margin-right: 30px;  (右にスキマ)
+*/
