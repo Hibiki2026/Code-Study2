@@ -1,5 +1,4 @@
-<script>
-  let score = 0;
+let score = 0;
 
 //リセットボタンの動き
   document.getElementById("Reset").addEventListener("click", function() {
@@ -17,4 +16,3 @@
     score = score + 1
     document.getElementById("score-display").textContent = "¥" + score + "-";
   });
-</script>
