@@ -31,14 +31,14 @@ body{
 #export {
        position: fixed;
        bottom: 11.25px;
-       right: 164px;
+       right: 164-16px;
        height: 22.5px;
        font-size: 12px;
       }
 
 #inport {
        position: fixed;
-       right: 364px;
+       right: 332px;
        bottom: 11.25px;
        height: 22.5px;
        font-size: 12px;
