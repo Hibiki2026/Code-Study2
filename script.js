@@ -1,10 +1,14 @@
-let score = 0;
+let saveScore = localStorage.getItem("cookidScore");
+let score = savedScore ? Number(savedScore) : 0;
+document.getElementById("score-display").textContent = "¥" + score + "-";
+
 
 //リセットボタンの動き
   document.getElementById("Reset").addEventListener("click", function() {
     if (confirm("本当にリセットしますか？")){
       score = 0;
-      document.getElementById("score-display").textContent = score;
+      localStrage.removeItem("cookieScore");
+      document.getElementById("score-display").textContent = "¥" + score + "-";
       alert("リセットしました")
     }else{
       alert("ゲームに戻ります")
@@ -14,5 +18,6 @@ let score = 0;
 //クッキーが押された時の動き
   document.getElementById("cookie-btn").addEventListener("click", function(){
     score = score + 1
+    localStrage.setItem("cookieScore", score)
     document.getElementById("score-display").textContent = "¥" + score + "-";
   });
