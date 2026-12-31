@@ -75,7 +75,7 @@
     <!-- ゲーム時画面 -->
     <div id="game">
       <p>今のスコア</p>
-      <p id="score-display">0</p>
+      <p id="score-display">"¥" + 0 + "ー"</p>
       <button id="cookie-btn"></button>
       <button id="Reset">リセット</button>
     </div>
@@ -96,7 +96,7 @@
      //クッキーが押された時の動き
       document.getElementById("cookie-btn").addEventListener("click", function(){
         score = score + 1
-        document.getElementById("score-display").textContent = "¥" + score + "-";
+        document.getElementById("score-display").textContent = "¥" + score + "ー";
       });
     </script>
   </body>
