@@ -27,6 +27,15 @@ body{
        height: 22.5px;
        font-size: 12px;
       }
+
+#export {
+       position: fixed;
+       bottom: 11.25px;
+       right: 164px;
+       height: 22.5px;
+       font-size: 12px;
+}
+
 #cookie-btn {
       width: 220px;
       height: 220px;
@@ -99,7 +108,6 @@ body{
        /* 3. 芝生のすぐ下に影を落として立体感を出す */
        box-shadow: inset 0 6px 8px rgba(0, 0, 0, 0.45);
      }
-
 
 
     /*
