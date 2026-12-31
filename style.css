@@ -22,7 +22,7 @@ body{
       #Reset {
        position: fixed;
        bottom: 11.25px;
-       left: 32px;
+       right: 32px;
        width: 100px;
        height: 22.5px;
        font-size: 12px;
