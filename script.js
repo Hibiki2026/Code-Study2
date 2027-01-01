@@ -1,6 +1,6 @@
 let saveScore = localStorage.getItem("cookieScore");
 let score = saveScore ? Number(saveScore) : 0;
-document.getElementById("score-display").textContent = "¥" + score + "-";
+document.getElementById("score-display").textContent = "$" + score + "-";
 
 
 //リセットボタンの動き
@@ -8,7 +8,7 @@ document.getElementById("score-display").textContent = "¥" + score + "-";
     if (confirm("本当にリセットしますか？")){
       score = 0;
       localStorage.removeItem("cookieScore");
-      document.getElementById("score-display").textContent = "¥" + score + "-";
+      document.getElementById("score-display").textContent = "$" + score + "-";
       alert("リセットしました")
     }else{
       alert("ゲームに戻ります")
@@ -17,9 +17,9 @@ document.getElementById("score-display").textContent = "¥" + score + "-";
 
 //クッキーが押された時の動き
   document.getElementById("cookie-btn").addEventListener("click", function(){
-    score = score + 1
+    score = score + 1 * 10
     localStorage.setItem("cookieScore", score)
-    document.getElementById("score-display").textContent = "¥" + score + "-";
+    document.getElementById("score-display").textContent = "$" + score + "-";
     let mini = document.createElement("div");
     mini.className = "mini-cookie";
     mini.style.left = (Math.random() * 33) + "%";
@@ -43,7 +43,7 @@ document.getElementById("score-display").textContent = "¥" + score + "-";
       if (decoded.startsWith("Cookie-") && decoded.endsWith("-save")){
         let numberText = decoded.replace("Cookie-", "").replace("-save", "");
         score = Number(numberText);
-        document.getElementById("score-display").textContent = "¥" + score + "-";
+        document.getElementById("score-display").textContent = "$" + score + "-";
         localStorage.setItem("cookieScore", score);
       }
     } catch (e) {
