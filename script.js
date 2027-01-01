@@ -21,3 +21,13 @@ document.getElementById("score-display").textContent = "¥" + score + "-";
     localStrage.setItem("cookieScore", score)
     document.getElementById("score-display").textContent = "¥" + score + "-";
   });
+
+//エクスポート（コード発行）が押された時の動き
+  document.getElemtntById("export").addEventListener("click", function(){
+    let code = btoa("Cookie-" + score + "-save");
+    aleart("引き継ぎコード：¥n" + code);
+ })
+//インポート（コード取り込み）が押された時の動き
+  document.getElementById("inport").addEventListener("click", function(){
+    
+  })
