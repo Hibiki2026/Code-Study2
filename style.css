@@ -172,43 +172,34 @@ body{
 */
 
 /* ==========================================
-   ▼ ここから下をそのまま一番下に書き足すだけ！
-   （今の位置や大きさ、アニメーションはそのまま残ります）
+   ▼ 本家『Cookie Clicker』公式デザイン再現版
    ========================================== */
 
 #cookie-btn {
   z-index: 10;
-  border-radius: 48% 52% 51% 49% / 50% 47% 53% 50%;
-  border: 4px solid #7d4212;
+  border-radius: 50%; /* いびつさをなくして綺麗な正円に */
+  border: 3px solid #6e360c;
 
-  /* 大小10粒の立体チョコチップ ＋ 黄金焼き色 */
+  /* ゴロッとした大きめチョコチップ6粒 ＋ サクサクビスケット生地 */
   background:
-    radial-gradient(circle at 26% 28%, #3b1e0e 14px, transparent 15px),
-    radial-gradient(circle at 64% 22%, #3b1e0e 11px, transparent 12px),
-    radial-gradient(circle at 76% 52%, #3b1e0e 16px, transparent 17px),
-    radial-gradient(circle at 46% 48%, #3b1e0e 13px, transparent 14px),
-    radial-gradient(circle at 22% 62%, #3b1e0e 12px, transparent 13px),
-    radial-gradient(circle at 42% 78%, #3b1e0e 15px, transparent 16px),
-    radial-gradient(circle at 68% 76%, #3b1e0e 10px, transparent 11px),
-    radial-gradient(circle at 48% 24%, #3b1e0e 7px, transparent 8px),
-    radial-gradient(circle at 80% 34%, #3b1e0e 8px, transparent 9px),
-    radial-gradient(circle at 28% 45%, #3b1e0e 6px, transparent 7px),
-    radial-gradient(circle at 26% 30%, #6e3914 15px, transparent 17px),
-    radial-gradient(circle at 64% 24%, #6e3914 12px, transparent 14px),
-    radial-gradient(circle at 76% 54%, #6e3914 17px, transparent 19px),
-    radial-gradient(circle at 46% 50%, #6e3914 14px, transparent 16px),
-    radial-gradient(circle at 22% 64%, #6e3914 13px, transparent 15px),
-    radial-gradient(circle at 42% 80%, #6e3914 16px, transparent 18px),
-    radial-gradient(circle at 35% 32%, #f5be78 0%, #d4883b 55%, #9e561b 88%, #73390c 100%);
+    /* チョコチップ（二重影を消してスッキリした濃いチョコ色に） */
+    radial-gradient(circle at 28% 30%, #3d1d0c 16px, transparent 17px),
+    radial-gradient(circle at 66% 26%, #3d1d0c 13px, transparent 14px),
+    radial-gradient(circle at 73% 60%, #3d1d0c 17px, transparent 18px),
+    radial-gradient(circle at 46% 52%, #3d1d0c 14px, transparent 15px),
+    radial-gradient(circle at 25% 66%, #3d1d0c 12px, transparent 13px),
+    radial-gradient(circle at 52% 80%, #3d1d0c 15px, transparent 16px),
 
-  /* 3重の立体シャドウ */
+    /* 本家特有の香ばしいビスケット生地の色合い */
+    radial-gradient(circle at 38% 35%, #e8a764 0%, #c97e38 62%, #944e16 92%, #6e360c 100%);
+
+  /* スッキリした厚みと浮き上がり影 */
   box-shadow:
-    inset 0 10px 18px rgba(255, 235, 190, 0.55),
-    inset 0 -14px 24px rgba(55, 20, 4, 0.85),
-    0 16px 32px rgba(0, 0, 0, 0.65);
+    inset 0 6px 12px rgba(255, 230, 185, 0.45),
+    inset 0 -10px 18px rgba(60, 22, 4, 0.75),
+    0 12px 24px rgba(0, 0, 0, 0.55);
 
-  /* ポヨンッと弾むバネ動き */
-  transition: transform 0.14s cubic-bezier(0.17, 0.89, 0.32, 1.49), box-shadow 0.14s;
+  transition: transform 0.12s cubic-bezier(0.17, 0.89, 0.32, 1.49);
 }
 
 #cookie-btn:hover {
@@ -216,30 +207,23 @@ body{
 }
 
 #cookie-btn:active {
-  transform: scale(0.91);
-  box-shadow:
-    inset 0 6px 12px rgba(255, 235, 190, 0.4),
-    inset 0 -8px 16px rgba(55, 20, 4, 0.9),
-    0 6px 14px rgba(0, 0, 0, 0.7);
+  transform: scale(0.92);
 }
 
+/* ミニクッキーも同じテイストの4粒デザインに統一 */
 .mini-cookie {
-  border-radius: 47% 53% 50% 48% / 51% 48% 52% 49%;
-  border: 2px solid #7d4212;
+  border-radius: 50%;
+  border: 2px solid #6e360c;
 
-  /* ミニクッキー用のチョコチップ6粒 ＋ 黄金焼き色 */
   background:
-    radial-gradient(circle at 28% 30%, #3b1e0e 5px, transparent 6px),
-    radial-gradient(circle at 66% 26%, #3b1e0e 4px, transparent 5px),
-    radial-gradient(circle at 72% 64%, #3b1e0e 6px, transparent 7px),
-    radial-gradient(circle at 34% 70%, #3b1e0e 5px, transparent 6px),
-    radial-gradient(circle at 48% 48%, #3b1e0e 4px, transparent 5px),
-    radial-gradient(circle at 22% 52%, #3b1e0e 3px, transparent 4px),
-    radial-gradient(circle at 35% 32%, #f5be78 0%, #d4883b 60%, #8a4712 100%);
+    radial-gradient(circle at 30% 30%, #3d1d0c 6px, transparent 7px),
+    radial-gradient(circle at 68% 32%, #3d1d0c 5px, transparent 6px),
+    radial-gradient(circle at 65% 68%, #3d1d0c 6px, transparent 7px),
+    radial-gradient(circle at 32% 68%, #3d1d0c 5px, transparent 6px),
+    radial-gradient(circle at 38% 35%, #e8a764 0%, #c97e38 65%, #874410 100%);
 
   box-shadow:
-    inset 0 4px 8px rgba(255, 235, 190, 0.5),
-    inset 0 -6px 10px rgba(55, 20, 4, 0.8),
-    0 6px 12px rgba(0, 0, 0, 0.5);
+    inset 0 3px 6px rgba(255, 230, 185, 0.4),
+    inset 0 -5px 8px rgba(60, 22, 4, 0.75),
+    0 5px 10px rgba(0, 0, 0, 0.45);
 }
-
