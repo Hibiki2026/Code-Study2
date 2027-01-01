@@ -31,14 +31,14 @@ document.getElementById("score-display").textContent = "¥" + score + "-";
 //インポート（コード取り込み）が押された時の動き
   document.getElementById("inport").addEventListener("click", function(){
     let inputCode = prompt("引き継ぎコードを入力してください");
-    if (input == null) return;
+    if (inputCode == null) return;
     try {
       let decoded = atob(inputCode);
-      if (decoded.stratWith("Cookie-") && decoded.endWith("-save")){
+      if (decoded.stratsWith("Cookie-") && decoded.endsWith("-save")){
         let numberText = decoded.replace("Cookie-", "").replace("-save", "");
         score = Number(numberText);
         document.getElementById("score-display").textContent = "¥" + score + "-";
-        localStrage.setItem("cookieScore", score);
+        localStorage.setItem("cookieScore", score);
       }
     } catch (e) {
       alert("引き継ぎコードを間違えています！");
