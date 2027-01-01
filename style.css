@@ -128,17 +128,17 @@ body{
 /*落ちてくるクッキー*/
 .mini-cookie {
        position: fixed;
-       top: -80px;
-       width: 80px;
+       top: -50px;
+       width: 50px;
        border-radius: 50%;
-       height: 80px;
+       height: 50px;
        border: 2px solid #9c5b21;
        background-color: #c47d3b;
        z-index: 1;
        pointer-events: none;
        animation: fall 2s ease-in forwards;
 }
-       @keyframes fall{from{top: -80px;}
+       @keyframes fall{from{top: -50px;}
                        to{top: 100%;
                           transform: rotate(180deg);
                          }
