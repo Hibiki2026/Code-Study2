@@ -2,6 +2,30 @@ body{
        margin: 0;
        color: white;
       }
+
+#ground {
+       position: fixed;
+       left: 0px;
+       bottom: 0px;
+       width: 100%;
+       height: 45px;
+
+       /* 1. 上のフチに緑の芝生ラインをつける */
+       border-top: 8px solid #3e8e41;
+ 
+       /* 2. 土のグラデーション ＋ 小石のツブツブ模様を重ねる */
+       background:
+         radial-gradient(circle at 20% 40%, #3d2511 3px, transparent 4px),
+         radial-gradient(circle at 55% 70%, #8c5a32 4px, transparent 5px),
+         radial-gradient(circle at 80% 35%, #3d2511 3px, transparent 4px),
+         linear-gradient(to bottom, #7a4e28, #4d2f16);
+       background-size: 120px 45px; /* 120px幅ごとに小石の模様を繰り返す */
+
+       /* 3. 芝生のすぐ下に影を落として立体感を出す */
+       box-shadow: inset 0 6px 8px rgba(0, 0, 0, 0.45);
+       z-index: -1;
+     }
+
 #ground2{
        text-align: center;
        background: repeating-linear-gradient(
@@ -17,6 +41,7 @@ body{
        width: 100%;
        height: calc(100% - 45px);
        left: 0px;
+       z-index: -1;
        }
      
 #Reset {
@@ -93,28 +118,6 @@ body{
       top: 50px;
       left: 205px;
       font-size: 24px;
-     }
-
-#ground {
-       position: fixed;
-       left: 0px;
-       bottom: 0px;
-       width: 100%;
-       height: 45px;
-
-       /* 1. 上のフチに緑の芝生ラインをつける */
-       border-top: 8px solid #3e8e41;
- 
-       /* 2. 土のグラデーション ＋ 小石のツブツブ模様を重ねる */
-       background:
-         radial-gradient(circle at 20% 40%, #3d2511 3px, transparent 4px),
-         radial-gradient(circle at 55% 70%, #8c5a32 4px, transparent 5px),
-         radial-gradient(circle at 80% 35%, #3d2511 3px, transparent 4px),
-         linear-gradient(to bottom, #7a4e28, #4d2f16);
-       background-size: 120px 45px; /* 120px幅ごとに小石の模様を繰り返す */
-
-       /* 3. 芝生のすぐ下に影を落として立体感を出す */
-       box-shadow: inset 0 6px 8px rgba(0, 0, 0, 0.45);
      }
 
 
