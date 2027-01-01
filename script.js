@@ -29,6 +29,7 @@ document.getElementById("score-display").textContent = "¥" + score + "-";
  });
 
 //インポート（コード取り込み）が押された時の動き
+  inputCode = inputCode.trim();
   document.getElementById("inport").addEventListener("click", function(){
     let inputCode = prompt("引き継ぎコードを入力してください");
     if (inputCode == null) return;
