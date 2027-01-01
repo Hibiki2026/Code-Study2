@@ -34,7 +34,7 @@ document.getElementById("score-display").textContent = "¥" + score + "-";
     if (inputCode == null) return;
     try {
       let decoded = atob(inputCode);
-      if (decoded.stratsWith("Cookie-") && decoded.endsWith("-save")){
+      if (decoded.startsWith("Cookie-") && decoded.endsWith("-save")){
         let numberText = decoded.replace("Cookie-", "").replace("-save", "");
         score = Number(numberText);
         document.getElementById("score-display").textContent = "¥" + score + "-";
