@@ -15,7 +15,7 @@ document.getElementById("score-display").textContent = "¥" + score + "-";
       alert("ゲームに戻ります")
     };
   });
-  alert("JavaScript動いてる");
+
 //クッキーが押された時の動き
   document.getElementById("cookie-btn").addEventListener("click", function(){
     score = score + 1
