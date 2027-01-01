@@ -25,15 +25,15 @@ document.getElementById("score-display").textContent = "¥" + score + "-";
 //エクスポート（コード発行）が押された時の動き
   document.getElementById("export").addEventListener("click", function(){
     let code = btoa("Cookie-" + score + "-save");
-    alert("引き継ぎコード：¥n" + code);
+    prompt("下のコードをコピーしてね", code);
  });
 
 //インポート（コード取り込み）が押された時の動き
   document.getElementById("inport").addEventListener("click", function(){
     let inputCode = prompt("引き継ぎコードを入力してください");
     if (inputCode == null) return;
+    inputCode = inputCode.trim();
     try {
-      inputCode = inputCode.trim();
       let decoded = atob(inputCode);
       if (decoded.startsWith("Cookie-") && decoded.endsWith("-save")){
         let numberText = decoded.replace("Cookie-", "").replace("-save", "");
