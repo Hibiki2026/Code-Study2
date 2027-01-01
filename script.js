@@ -22,7 +22,7 @@ document.getElementById("score-display").textContent = "¥" + score + "-";
     localStorage.setItem("cookieScore", score)
     document.getElementById("score-display").textContent = "¥" + score + "-";
   });
-
+  alert("JavaScript動いてる");
 //エクスポート（コード発行）が押された時の動き
   document.getElementById("export").addEventListener("click", function(){
     let code = btoa("Cookie-" + score + "-save");
