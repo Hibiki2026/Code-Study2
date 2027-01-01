@@ -14,14 +14,14 @@ document.getElementById("score-display").textContent = "¥" + score + "-";
       alert("ゲームに戻ります")
     };
   });
-
+  alert("JavaScript動いてる");
 //クッキーが押された時の動き
   document.getElementById("cookie-btn").addEventListener("click", function(){
     score = score + 1
     localStorage.setItem("cookieScore", score)
     document.getElementById("score-display").textContent = "¥" + score + "-";
   });
-  alert("JavaScript動いてる");
+
 //エクスポート（コード発行）が押された時の動き
   document.getElementById("export").addEventListener("click", function(){
     let code = btoa("Cookie-" + score + "-save");
