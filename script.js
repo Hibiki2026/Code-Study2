@@ -1,4 +1,3 @@
-alert("JavaScript動いてる");
 let saveScore = localStorage.getItem("cookieScore");
 let score = savedScore ? Number(savedScore) : 0;
 document.getElementById("score-display").textContent = "¥" + score + "-";
