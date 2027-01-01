@@ -69,6 +69,7 @@ body{
        font-size: 12px;
       }
 
+/*クッキー本体*/
 #cookie-btn {
       width: 220px;
       height: 220px;
@@ -91,12 +92,12 @@ body{
         inset 0 0 20px rgba(84, 42, 10, 0.7),
         0 10px 20px rgba(0, 0, 0, 0.3);
 
-      transition: transform 0.08s; /* 押したときの動きをなめらかにする */
+      transition: transform 0.1s; /* 押したときの動きをなめらかにする */
      }
 
 /* クリック（タップ）した瞬間に少しへこむ動き */
 #cookie-btn:active {
-      transform: scale(0.90);
+      transform: scale(1);
       box-shadow:
         inset 0 0 25px rgba(84, 42, 10, 0.8),
         0 4px 10px rgba(0, 0, 0, 0.3);
