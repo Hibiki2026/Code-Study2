@@ -1,8 +1,8 @@
 let saveScore = localStorage.getItem("cookieScore");
-let score = savedScore ? Number(savedScore) : 0;
+let score = saveScore ? Number(saveScore) : 0;
 document.getElementById("score-display").textContent = "¥" + score + "-";
 
-alert("JavaScript動いてる");
+
 //リセットボタンの動き
   document.getElementById("Reset").addEventListener("click", function() {
     if (confirm("本当にリセットしますか？")){
