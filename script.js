@@ -7,7 +7,7 @@ document.getElementById("score-display").textContent = "¥" + score + "-";
   document.getElementById("Reset").addEventListener("click", function() {
     if (confirm("本当にリセットしますか？")){
       score = 0;
-      localStrage.removeItem("cookieScore");
+      localSotrage.removeItem("cookieScore");
       document.getElementById("score-display").textContent = "¥" + score + "-";
       alert("リセットしました")
     }else{
@@ -18,12 +18,29 @@ document.getElementById("score-display").textContent = "¥" + score + "-";
 //クッキーが押された時の動き
   document.getElementById("cookie-btn").addEventListener("click", function(){
     score = score + 1
-    localStrage.setItem("cookieScore", score)
+    localStorage.setItem("cookieScore", score)
     document.getElementById("score-display").textContent = "¥" + score + "-";
   });
 
 //エクスポート（コード発行）が押された時の動き
-  document.getElemtntById("export").addEventListener("click", function(){
+  document.getElementById("export").addEventListener("click", function(){
     let code = btoa("Cookie-" + score + "-save");
-    aleart("引き継ぎコード：¥n" + code);
+    alert("引き継ぎコード：¥n" + code);
  });
+
+//インポート（コード取り込み）が押された時の動き
+  document.getElementById("inport").addEventListener("click", function(){
+    let inputCode = prompt("引き継ぎコードを入力してください");
+    if (input == null) return;
+    try {
+      let decoded = atob(inputCode);
+      if (decoded.stratWith("Cookie-") && decoded.endWith("-save")){
+        let numberText = decoded.replace("Cookie-", "").replace("-save", "");
+        score = Number(numberText);
+        document.getElementById("score-display").textContent = "¥" + score + "-";
+        localStrage.setItem("cookieScore", score);
+      }
+    } catch (e) {
+      alert("引き継ぎコードを間違えています！");
+    }
+  });
