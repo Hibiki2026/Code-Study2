@@ -57,7 +57,7 @@ body{
        bottom: 45px;
        width: 100%;
        height: calc(100% - 45px);
-       right: calc(67% + 80px);
+       right: calc(67% - 80px);
        z-index: -1;
        }
      
