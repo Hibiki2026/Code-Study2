@@ -1,7 +1,10 @@
-body{
+body {
        margin: 0;
        color: white;
       }
+
+h1,h3 {pointer-events: none;
+       text-align: center;}
 /*土↓*/
 #ground {
        position: fixed;
