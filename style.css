@@ -96,29 +96,53 @@ body{
 
 /* クリック（タップ）した瞬間に少しへこむ動き */
 #cookie-btn:active {
-      transform: scale(0.93);
+      transform: scale(0.90);
       box-shadow:
         inset 0 0 25px rgba(84, 42, 10, 0.8),
         0 4px 10px rgba(0, 0, 0, 0.3);
     }
+
+/*クッキー本体*/
 #cookie-btn {
       position: fixed;
+      z-index: 10;
       left: 150px;
       top: 150px
      }
+
+/*いくら溜まってるか*/
 #score-display {
       position: fixed;
       top: 80px;
       left: 250px;
       font-size: 24px;
      }
-
+/*今のスコア*/
 #nowscore {
       position: fixed;
       top: 50px;
       left: 205px;
       font-size: 24px;
      }
+
+/*落ちてくるクッキー*/
+.mini-cookie {
+       position: fixed;
+       top: -80px;
+       width: 80px;
+       border-radius: 50%;
+       height: 80px;
+       border: 2px solid #9c5b21;
+       background-color: #c47d3b;
+       z-index: 1;
+       pointer-events: none;
+       animation: fall 2s ease-in forwards;
+}
+       @keyframes fall{from{top: -80px;}
+                       to{top: 100%;
+                          transform: rotate(180deg);
+                         }
+                      }
 
 
     /*
