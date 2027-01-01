@@ -41,6 +41,6 @@ document.getElementById("score-display").textContent = "¥" + score + "-";
         localStorage.setItem("cookieScore", score);
       }
     } catch (e) {
-      alert("引き継ぎコードを間違えています！");
-    }
+      alert("引き継ぎコードを間違えています！")
+    };
   });
