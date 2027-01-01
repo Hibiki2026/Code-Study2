@@ -20,6 +20,10 @@ document.getElementById("score-display").textContent = "¥" + score + "-";
     score = score + 1
     localStorage.setItem("cookieScore", score)
     document.getElementById("score-display").textContent = "¥" + score + "-";
+    let mini = document.createElement("div");
+    mini.className = "mini-cookie";
+    mini.style.left = "clac((100% / 3 - 80px) * " + Math.random() + ")";
+    document.body.appendChild(mini);
   });
 
 //エクスポート（コード発行）が押された時の動き
