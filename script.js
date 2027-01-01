@@ -1,4 +1,4 @@
-let saveScore = localStorage.getItem("cookidScore");
+let saveScore = localStorage.getItem("cookieScore");
 let score = savedScore ? Number(savedScore) : 0;
 document.getElementById("score-display").textContent = "¥" + score + "-";
 
@@ -7,7 +7,7 @@ document.getElementById("score-display").textContent = "¥" + score + "-";
   document.getElementById("Reset").addEventListener("click", function() {
     if (confirm("本当にリセットしますか？")){
       score = 0;
-      localSotrage.removeItem("cookieScore");
+      localStorage.removeItem("cookieScore");
       document.getElementById("score-display").textContent = "¥" + score + "-";
       alert("リセットしました")
     }else{
