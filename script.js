@@ -22,7 +22,7 @@ document.getElementById("score-display").textContent = "¥" + score + "-";
     document.getElementById("score-display").textContent = "¥" + score + "-";
     let mini = document.createElement("div");
     mini.className = "mini-cookie";
-    mini.style.left = "clac((100% / 3 - 80px) * " + Math.random() + ")";
+    mini.style.left = (Math.random() * 33) + "%";
     document.body.appendChild(mini);
     setTimeout(function() { mini.remove(); }, 2000);
   });
