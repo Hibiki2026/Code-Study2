@@ -24,6 +24,7 @@ document.getElementById("score-display").textContent = "¥" + score + "-";
     mini.className = "mini-cookie";
     mini.style.left = "clac((100% / 3 - 80px) * " + Math.random() + ")";
     document.body.appendChild(mini);
+    setTimeout(function() { mini.remove(); }, 2000);
   });
 
 //エクスポート（コード発行）が押された時の動き
