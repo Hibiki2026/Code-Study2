@@ -32,8 +32,8 @@ document.getElementById("score-display").textContent = "¥" + score + "-";
   document.getElementById("inport").addEventListener("click", function(){
     let inputCode = prompt("引き継ぎコードを入力してください");
     if (inputCode == null) return;
-    inputCode = inputCode.trim();
     try {
+      inputCode = inputCode.trim();
       let decoded = atob(inputCode);
       if (decoded.startsWith("Cookie-") && decoded.endsWith("-save")){
         let numberText = decoded.replace("Cookie-", "").replace("-save", "");
